@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prop Wbsite</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      background: white;
+      position: fixed;
+      width: 95%;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #00bfff;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: #000000;
+      font-size: 16px;
+    }
+    .hero {
+      height: 100vh;
+     background-image: url(img/hero_bg_1.jpg);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .search-box {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+
+    .search-box input {
+      padding: 15px;
+      width: 300px;
+      border: none;
+      border-radius: 25px 0 0 25px;
+      outline: none;
+      font-size: 16px;
+    }
+
+    .search-box button {
+      padding: 15px 25px;
+      border: none;
+      border-radius: 0 25px 25px 0;
+      background-color: purple;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+ h2 {
+      font-size: 28px;
+      font-weight: bold;
+      color: #2a607c;
+      margin-bottom: 20px;
+      text-align: center; /* heading bhi center ho jaye */
+    }
+
+    .properties {
+      display: flex;
+      justify-content: center; 
+      gap: 20px;
+      flex-wrap: wrap; 
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 15px;
+      text-align: left;
+    }
+        h2 {
+      font-size: 28px;
+      font-weight: bold;
+      color: #00aaff;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    .testimonials {
+      display: flex;
+      justify-content: center; 
+      gap: 30px;
+      flex-wrap: wrap; 
+    }
+
+    .testimonial-card {
+      width: 280px;
+      text-align: center;
+    }
+
+    .testimonial-card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .testimonial-card h3 {
+      font-size: 18px;
+      color: #00aaff;
+      margin: 5px 0;
+    }
+
+    .testimonial-card p {
+      font-size: 14px;
+      color: #000000;
+      margin: 10px 0;
+      line-height: 1.5;
+    }
+
+    .testimonial-card .role {
+      font-size: 13px;
+      color: #000000;
+    }
+        .section {
+      padding: 50px 80px;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 30px;
+      font-weight: bold;
+      color: #000000;
+      margin-bottom: 15px;
+    }
+
+    .section p {
+      font-size: 16px;
+      color: #000000;
+      margin-bottom: 40px;
+    }
+
+    .content {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .content img {
+      width: 680px;
+    }
+
+    .features {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      text-align: left;
+      max-width: 400px;
+    }
+
+    .feature {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .icon {
+      width: 50px;
+      height: 50px;
+      background: #000000;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+
+    .feature h3 {
+      font-size: 18px;
+      font-weight: bold;
+      margin: 0;
+      color: #000000;
+    }
+
+    .feature p {
+      font-size: 14px;
+      margin: 5px 0 0;
+      color: #000000;
+    }
+    .footer {
+background: #d1cfcf;
+text-align: center;
+padding: 40px 20px;
+color: #000000;
+}
+.footer h2 {
+margin-bottom: 20px;
+color: #000000;
+}
+.footer button {
+background: purple;
+border: none;
+color: #fff;
+padding: 12px 30px;
+border-radius: 25px;
+font-size: 16px;
+cursor: pointer;
+margin-bottom: 40px;
+}
+.footer-container {
+display: flex;
+justify-content: space-around;
+flex-wrap: wrap;
+margin-bottom: 20px;
+}
+.footer-column {
+text-align: left;
+margin: 10px;
+}
+.footer-column h4 {
+font-size: 14px;
+margin-bottom: 10px;
+font-weight: bold;
+}
+.footer-column p, .footer-column a {
+font-size: 14px;
+color: #000000;
+text-decoration: none;
+display: block;
+margin-bottom: 6px;
+}
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <div class="logo">Props</div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Properties</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact Us</a></li>
+    </ul>
+  </div>
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Find a Perfect Dream House</h1>
+      <div class="search-box">
+        <input type="text" placeholder="Your zip code or City eg New York">
+        <button>Search</button>
+      </div>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam enim pariatur similique.
+        <br> Numquam enim pariatur similique.
+      </p>
+     
+    </div>
+  </section>
+<h2>POPULAR PROPERTIES</h2>
+
+  <div class="properties">
+    <div class="card">
+      <img src="img/img_7.jpg.webp" alt="Property 1">
+      <div class="card-body">
+        <p class="price">$3,298,000</p>
+        <p class="address">5232 North Carolina Ave. 21BC</p>
+        <p class="location">Carolina, USA</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img/k.webp" alt="Property 2">
+      <div class="card-body">
+        <p class="price">$3,298,000</p>
+        <p class="address">5232 North Carolina Ave. 21BC</p>
+        <p class="location">Carolina, USA</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="img/l.webp" alt="Property 3">
+      <div class="card-body">
+        <p class="price">$3,298,000</p>
+        <p class="address">5232 North Carolina Ave. 21BC</p>
+        <p class="location">Carolina, USA</p>
+      </div>
+    </div>
+  </div>
+  <h2>TESTIMONIALS</h2>
+
+  <div class="testimonials">
+    <div class="testimonial-card">
+      <img src="img/s.webp" alt="Carol Houston">
+      <h3>Carol Houston</h3>
+      <p>“Far far away, behind the word mountains, far from the countries Vokalia and Consonantia...”</p>
+      <p class="role">Designer, Co-founder</p>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="img/e.webp" alt="Synthia Cameron">
+      <h3>Synthia Cameron</h3>
+      <p>“Far far away, behind the word mountains, far from the countries Vokalia and Consonantia...”</p>
+      <p class="role">Designer, Co-founder</p>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="img/t.webp" alt="Davin Smith">
+      <h3>Davin Smith</h3>
+      <p>“Far far away, behind the word mountains, far from the countries Vokalia and Consonantia...”</p>
+      <p class="role">Designer, Co-founder</p>
+    </div>
+  </div>
+    <section class="section">
+    <h2>WE BRING DREAM HOMES TO REALITY</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+       Numquam enim pariatur similique debitis vel nisi qui reprehenderit totam? Quod maiores.</p>
+    <div class="content">
+      <img src="img/h.webp" alt="Building">
+
+      <div class="features">
+        <div class="feature">
+          <div class="icon">🏠</div>
+          <div>
+            <h3>QUALITY PROPERTIES</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum iste.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="icon">👤</div>
+          <div>
+            <h3>TOP RATED AGENTS</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum iste.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="icon">🔒</div>
+          <div>
+            <h3>EASY AND SAFE</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum iste.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+   <h2>Our Agerment</h2>
+
+  <div class="testimonials">
+    <div class="testimonial-card">
+      <img src="img/s.webp" alt="Carol Houston">
+      <h3>Carol Houston</h3>
+      <p>“Far far away, behind the word mountains, far from the countries Vokalia and Consonantia...”</p>
+      <p class="role">Designer, Co-founder</p>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="img/e.webp" alt="Synthia Cameron">
+      <h3>Synthia Cameron</h3>
+      <p>“Far far away, behind the word mountains, far from the countries Vokalia and Consonantia...”</p>
+      <p class="role">Designer, Co-founder</p>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="img/t.webp" alt="Davin Smith">
+      <h3>Davin Smith</h3>
+      <p>“Far far away, behind the word mountains, far from the countries Vokalia and Consonantia...”</p>
+      <p class="role">Designer, Co-founder</p>
+    </div>
+  </div>
+  <footer class="footer">
+<h2>Be a part of our growing real state agents</h2>
+<button>Apply for Real Estate agent</button>
+
+
+<div class="footer-container">
+<div class="footer-column">
+<h4>CONTACT</h4>
+<p>43 Raymouth Rd. Baltemoer, London 3910</p>
+<p>+1(123)-456-7890</p>
+<p>+1(123)-456-7890</p>
+<a href="mailto:info@mydomain.com">info@mydomain.com</a>
+</div>
+<div class="footer-column">
+<h4>SOURCES</h4>
+<a href="#">About us</a>
+<a href="#">Services</a>
+<a href="#">Vision</a>
+<a href="#">Mission</a>
+<a href="#">Terms</a>
+<a href="#">Privacy</a>
+</div>
+<div class="footer-column">
+<h4>&nbsp;</h4>
+<a href="#">Partners</a>
+<a href="#">Business</a>
+<a href="#">Careers</a>
+<a href="#">Blog</a>
+<a href="#">FAQ</a>
+<a href="#">Creative</a>
+</div>
+<div class="footer-column">
+<h4>LINKS</h4>
+<a href="#">Our Vision</a>
+<a href="#">About us</a>
+<a href="#">Contact us</a>
+</div>
+</body>
+</html>
